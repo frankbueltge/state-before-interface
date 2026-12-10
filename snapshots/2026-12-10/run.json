@@ -1,0 +1,76 @@
+{
+  "candidates": {
+    "declined": [],
+    "open": []
+  },
+  "date": "2026-12-10",
+  "envelope_version": 1,
+  "failures": [
+    {
+      "error": "HTTP 202",
+      "scope": "xml:847541-2026"
+    },
+    {
+      "error": "HTTP 202",
+      "scope": "xml:847576-2026"
+    },
+    {
+      "error": "HTTP 202",
+      "scope": "xml:847873-2026"
+    },
+    {
+      "error": "HTTP 202",
+      "scope": "xml:850467-2026"
+    },
+    {
+      "error": "HTTP 202",
+      "scope": "xml:855272-2026"
+    },
+    {
+      "error": "HTTP 202",
+      "scope": "xml:856662-2026"
+    },
+    {
+      "error": "HTTP 202",
+      "scope": "xml:858093-2026"
+    },
+    {
+      "error": "HTTP 202",
+      "scope": "xml:859650-2026"
+    }
+  ],
+  "http_429": 0,
+  "new_matches": [
+    "847541-2026",
+    "847576-2026",
+    "847873-2026",
+    "850467-2026",
+    "855272-2026",
+    "856662-2026",
+    "858093-2026",
+    "859650-2026"
+  ],
+  "phrases": [
+    {
+      "lang": "eng",
+      "phrase": "artificial intelligence",
+      "total": 2,
+      "truncated": false
+    },
+    {
+      "lang": "deu",
+      "phrase": "Künstliche Intelligenz",
+      "total": 4,
+      "truncated": false
+    },
+    {
+      "lang": "fra",
+      "phrase": "intelligence artificielle",
+      "total": 2,
+      "truncated": false
+    }
+  ],
+  "rechecked": 0,
+  "requests": 11,
+  "signals": []
+}

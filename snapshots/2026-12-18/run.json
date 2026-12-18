@@ -1,0 +1,91 @@
+{
+  "candidates": {
+    "declined": [],
+    "open": []
+  },
+  "date": "2026-12-18",
+  "envelope_version": 1,
+  "failures": [
+    {
+      "error": "HTTP 202",
+      "scope": "xml:868940-2026"
+    },
+    {
+      "error": "HTTP 202",
+      "scope": "xml:870826-2026"
+    },
+    {
+      "error": "HTTP 202",
+      "scope": "xml:871391-2026"
+    },
+    {
+      "error": "HTTP 202",
+      "scope": "xml:871974-2026"
+    },
+    {
+      "error": "HTTP 202",
+      "scope": "xml:872710-2026"
+    },
+    {
+      "error": "HTTP 202",
+      "scope": "xml:872871-2026"
+    },
+    {
+      "error": "HTTP 202",
+      "scope": "xml:874041-2026"
+    },
+    {
+      "error": "HTTP 202",
+      "scope": "xml:874445-2026"
+    },
+    {
+      "error": "HTTP 202",
+      "scope": "xml:875615-2026"
+    },
+    {
+      "error": "HTTP 202",
+      "scope": "xml:877191-2026"
+    },
+    {
+      "error": "HTTP 202",
+      "scope": "xml:884018-2026"
+    }
+  ],
+  "http_429": 0,
+  "new_matches": [
+    "868940-2026",
+    "870826-2026",
+    "871391-2026",
+    "871974-2026",
+    "872710-2026",
+    "872871-2026",
+    "874041-2026",
+    "874445-2026",
+    "875615-2026",
+    "877191-2026",
+    "884018-2026"
+  ],
+  "phrases": [
+    {
+      "lang": "eng",
+      "phrase": "artificial intelligence",
+      "total": 6,
+      "truncated": false
+    },
+    {
+      "lang": "deu",
+      "phrase": "Künstliche Intelligenz",
+      "total": 3,
+      "truncated": false
+    },
+    {
+      "lang": "fra",
+      "phrase": "intelligence artificielle",
+      "total": 2,
+      "truncated": false
+    }
+  ],
+  "rechecked": 0,
+  "requests": 14,
+  "signals": []
+}

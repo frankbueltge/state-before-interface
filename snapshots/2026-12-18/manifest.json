@@ -1,0 +1,29 @@
+{
+  "entries": [
+    {
+      "bytes": 51200,
+      "file": "snapshots/2026-12-18/search/artificial-intelligence-p1.json",
+      "http_status": 200,
+      "retrieved_at": "2026-12-18T11:23:25+00:00",
+      "sha256": "9d92d78c9f242f87ef63a27b5bdd3f0b57d0cc8f85177f302b09c63190ec8f2a",
+      "url": "https://api.ted.europa.eu/v3/notices/search"
+    },
+    {
+      "bytes": 25905,
+      "file": "snapshots/2026-12-18/search/kunstliche-intelligenz-p1.json",
+      "http_status": 200,
+      "retrieved_at": "2026-12-18T11:23:26+00:00",
+      "sha256": "5757c702b59805ed527cec3430f19b408f45ca01b0321e1995ed6d4ca2358a4d",
+      "url": "https://api.ted.europa.eu/v3/notices/search"
+    },
+    {
+      "bytes": 17793,
+      "file": "snapshots/2026-12-18/search/intelligence-artificielle-p1.json",
+      "http_status": 200,
+      "retrieved_at": "2026-12-18T11:23:28+00:00",
+      "sha256": "d8b1e1bb163762ed498bb800b5275d140467ccef74d8906842201c07238b7e61",
+      "url": "https://api.ted.europa.eu/v3/notices/search"
+    }
+  ],
+  "run_date": "2026-12-18"
+}
